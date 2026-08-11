@@ -1,16 +1,16 @@
 /*  your css code here. If applicable */
 
-.yellow {
+#yellow {
 	background : yellow ;
 	border-width : 1px ;
 	border-color : green ;
 }
-.red {
+#red {
 	background : red ;
 	border-width : 1px ;
 	border-color : black ;
 }
-.green {
+#green {
 	background : green ;
 	border-width : 1px ;
 	border-color : yellow ;
